@@ -1,0 +1,8 @@
+langgraph
+langchain 
+sentence-transformers 
+faiss-cpu 
+groq 
+pandas 
+tqdm
+dotenv
